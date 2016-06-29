@@ -8,4 +8,5 @@
 * http://raganwald.com/
 
 * Ramdajs
-** https://github.com/skellock/ramdasauce
+  * https://github.com/skellock/ramdasauce
+  * https://github.com/sebinsua/ramda-debug
