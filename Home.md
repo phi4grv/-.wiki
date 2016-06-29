@@ -2,7 +2,10 @@
 # References
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
-## Functional Programming
+## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
 
 * http://raganwald.com/
+
+* Ramdajs
+** https://github.com/skellock/ramdasauce
