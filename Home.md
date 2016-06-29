@@ -12,3 +12,4 @@
   * https://github.com/sebinsua/ramda-debug
   * https://github.com/panosoft/ramda-utils
 * https://github.com/raganwald/method-combinators
+* https://github.com/paldepind/flyd
