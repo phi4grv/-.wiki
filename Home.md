@@ -11,3 +11,4 @@
   * https://github.com/skellock/ramdasauce
   * https://github.com/sebinsua/ramda-debug
   * https://github.com/panosoft/ramda-utils
+* https://github.com/raganwald/method-combinators
