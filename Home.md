@@ -4,6 +4,7 @@
 
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
+* https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504#.b1otxn8vi
 
 * http://raganwald.com/
 
