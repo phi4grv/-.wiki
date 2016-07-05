@@ -3,6 +3,7 @@
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
 ## Clojure
+* http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
 
 
