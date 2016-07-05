@@ -2,6 +2,10 @@
 # References
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
+## Clojure
+* http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
+
+
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
 * https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504#.b1otxn8vi
