@@ -17,6 +17,8 @@
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
 
+### Datomic
+* http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
 
 ## Functional Javascript
