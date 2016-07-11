@@ -17,6 +17,8 @@
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
 
+* http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
+
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
 * https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504#.b1otxn8vi
