@@ -22,6 +22,9 @@
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
 * https://aan.io/datomic-n00biness/
 
+### Clojure with Docker
+* http://www.rkn.io/2014/09/13/clojure-docker/
+
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
 * https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504#.b1otxn8vi
