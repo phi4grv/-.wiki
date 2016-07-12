@@ -24,6 +24,8 @@
 
 ### Clojure with Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
+* Wrapping Clojure Tooling in Containers: https://www.youtube.com/watch?v=FtkHgQSSb3c
+
 
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
