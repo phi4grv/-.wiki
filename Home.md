@@ -3,16 +3,10 @@
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
 ## Clojure
-* http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
-
 * https://funcool.github.io/clojurescript-unraveled/
-
 * https://github.com/metosin/kekkonen
 * http://yuppiechef.github.io/cqrs-server/
-
-* https://github.com/punkisdead/lein-cucumber
-
 * https://github.com/weavejester/environ
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
@@ -22,10 +16,18 @@
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
 * https://aan.io/datomic-n00biness/
 
-### Clojure with Docker
+### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
 * Wrapping Clojure Tooling in Containers: https://www.youtube.com/watch?v=FtkHgQSSb3c
 * http://stackoverflow.com/questions/22422820/connecting-to-a-headless-nrepl-running-in-a-docker-container-from-another-contai
+
+### Test
+* https://github.com/gphilipp/bdd-guide-clojure
+* https://github.com/punkisdead/lein-cucumber
+
+### Vim
+* http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
+
 
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
