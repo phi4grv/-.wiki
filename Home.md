@@ -10,6 +10,7 @@
 * https://github.com/weavejester/environ
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
+* http://www.flyingmachinestudios.com/programming/how-clojure-babies-are-made-lein-run/
 
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
