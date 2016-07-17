@@ -28,6 +28,7 @@
 ### Test
 * https://github.com/gphilipp/bdd-guide-clojure
 * https://github.com/punkisdead/lein-cucumber
+* http://alexander-hill.tumblr.com/post/85931712980/end-to-end-testing-a-clojure-http-server
 
 ### Vim
 * http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
