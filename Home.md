@@ -19,6 +19,7 @@
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
 * https://aan.io/datomic-n00biness/
+* https://github.com/jamesmartin/datomic-tutorial
 
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
