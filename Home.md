@@ -14,6 +14,8 @@
 
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
+* Ring
+  * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
