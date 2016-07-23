@@ -17,6 +17,8 @@
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
+
+
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
@@ -27,6 +29,9 @@
 * http://www.rkn.io/2014/09/13/clojure-docker/
 * Wrapping Clojure Tooling in Containers: https://www.youtube.com/watch?v=FtkHgQSSb3c
 * http://stackoverflow.com/questions/22422820/connecting-to-a-headless-nrepl-running-in-a-docker-container-from-another-contai
+
+### Monitoring
+* https://metrics-clojure.readthedocs.io/en/latest/
 
 ### Test
 * https://github.com/gphilipp/bdd-guide-clojure
