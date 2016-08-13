@@ -11,8 +11,10 @@
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
 * http://www.flyingmachinestudios.com/programming/how-clojure-babies-are-made-lein-run/
-* https://8thlight.com/blog/kevin-buchanan/2014/12/08/organizing-your-clojure-environment-and-logs-with-leiningen.html
 
+* Logging
+  * https://8thlight.com/blog/kevin-buchanan/2014/12/08/organizing-your-clojure-environment-and-logs-with-leiningen.html
+  * https://github.com/malcolmsparks/clj-logging-config
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
 * Ring
