@@ -15,6 +15,7 @@
 * Logging
   * https://8thlight.com/blog/kevin-buchanan/2014/12/08/organizing-your-clojure-environment-and-logs-with-leiningen.html
   * https://github.com/malcolmsparks/clj-logging-config
+  * https://github.com/ptaoussanis/timbre
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
 * Ring
