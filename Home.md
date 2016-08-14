@@ -1,5 +1,5 @@
-# Howtos
-## [Set Up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
+# How Tos
+## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
 
 # References
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
