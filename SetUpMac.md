@@ -4,3 +4,6 @@
 
 # Terminal
 * Zenburn Profile
+* Bash-it
+* Oh-my-zsh
+* Homeshick
