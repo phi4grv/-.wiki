@@ -45,6 +45,8 @@
 ### Vim
 * http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
 
+### Pair
+* http://collectiveidea.com/blog/archives/2014/02/18/a-simple-pair-programming-setup-with-ssh-and-tmux/
 
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
