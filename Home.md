@@ -49,6 +49,7 @@
 
 ### Pair
 * http://collectiveidea.com/blog/archives/2014/02/18/a-simple-pair-programming-setup-with-ssh-and-tmux/
+* [CVim](https://github.com/1995eaton/chromium-vim)
 
 ## Functional Javascript
 * http://www.fse.guru/how-do-i-learn-functional-programming-in-javascript-linkpost
