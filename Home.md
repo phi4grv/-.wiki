@@ -41,8 +41,11 @@
 * https://github.com/gphilipp/bdd-guide-clojure
 * https://github.com/punkisdead/lein-cucumber
 * http://alexander-hill.tumblr.com/post/85931712980/end-to-end-testing-a-clojure-http-server
-* http://blog.cognitect.com/blog/2016/7/26/clojure-spec-screencast-testing
 * http://blog.josephwilk.net/clojure/isolating-external-dependencies-in-clojure.html
+
+#### Property based test
+* http://blog.altometrics.com/2016/06/property-based-testing-with-clojure-and-datomic-part-1/
+* http://blog.cognitect.com/blog/2016/7/26/clojure-spec-screencast-testing
 
 ### Vim
 * http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
