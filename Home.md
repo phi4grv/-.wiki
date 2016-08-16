@@ -28,6 +28,7 @@
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
 * https://aan.io/datomic-n00biness/
 * https://github.com/jamesmartin/datomic-tutorial
+* https://github.com/pointslope/docker-datomic-example
 
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
