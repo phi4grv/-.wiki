@@ -29,6 +29,7 @@
 * https://aan.io/datomic-n00biness/
 * https://github.com/jamesmartin/datomic-tutorial
 * https://github.com/pointslope/docker-datomic-example
+* http://yellerapp.com/posts/2015-03-09-datomic-migrations.html
 
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
