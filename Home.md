@@ -20,6 +20,10 @@
   * https://github.com/ptaoussanis/timbre
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
+
+* Repl
+  * http://dev.solita.fi/2014/03/18/pimp-my-repl.html
+
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
