@@ -23,6 +23,7 @@
 
 * Repl
   * http://dev.solita.fi/2014/03/18/pimp-my-repl.html
+  * https://lambdaisland.com/guides/clojure-repls/
 
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
