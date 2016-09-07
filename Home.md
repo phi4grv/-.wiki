@@ -13,6 +13,7 @@
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
 * http://www.flyingmachinestudios.com/programming/how-clojure-babies-are-made-lein-run/
+* https://github.com/MichaelDrogalis/dire
 
 * Logging
   * https://8thlight.com/blog/kevin-buchanan/2014/12/08/organizing-your-clojure-environment-and-logs-with-leiningen.html
