@@ -21,6 +21,9 @@
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
 
+* Onyx
+  * http://www.stuttaford.me/2016/01/15/how-cognician-uses-onyx/
+
 * Repl
   * http://dev.solita.fi/2014/03/18/pimp-my-repl.html
   * https://lambdaisland.com/guides/clojure-repls/
