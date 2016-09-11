@@ -14,6 +14,8 @@
 * https://github.com/bbatsov/clojure-style-guide
 * http://www.flyingmachinestudios.com/programming/how-clojure-babies-are-made-lein-run/
 * https://github.com/MichaelDrogalis/dire
+* https://github.com/ztellman/potemkin
+
 * Config
   * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
 
