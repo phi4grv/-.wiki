@@ -15,7 +15,7 @@
 * http://www.flyingmachinestudios.com/programming/how-clojure-babies-are-made-lein-run/
 * https://github.com/MichaelDrogalis/dire
 * https://github.com/ztellman/potemkin
-
+* http://www.lispcast.com/json-serialization-api-clojure
 * Config
   * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
 
