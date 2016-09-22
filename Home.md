@@ -53,6 +53,9 @@
 ### Monitoring
 * https://metrics-clojure.readthedocs.io/en/latest/
 
+### Spec
+ * https://gist.github.com/jmglov/30571ede32d34208d77bebe51bb64f29
+
 ### Test
 * https://github.com/gphilipp/bdd-guide-clojure
 * https://github.com/punkisdead/lein-cucumber
