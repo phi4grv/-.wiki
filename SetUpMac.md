@@ -7,3 +7,6 @@
 * Bash-it
 * Oh-my-zsh
 * Homeshick
+
+# Misc
+* http://macnews.tistory.com/3736
