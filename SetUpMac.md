@@ -9,4 +9,4 @@
 * Homeshick
 
 # Misc
-* http://macnews.tistory.com/3736
+* 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/3736
