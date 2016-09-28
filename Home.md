@@ -7,8 +7,6 @@
 ## Clojure
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
 * https://funcool.github.io/clojurescript-unraveled/
-* https://github.com/metosin/kekkonen
-* http://yuppiechef.github.io/cqrs-server/
 * https://github.com/weavejester/environ
 * https://github.com/AvisoNovate/config
 * https://github.com/bbatsov/clojure-style-guide
@@ -38,6 +36,8 @@
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
 ### CQRS
+* https://github.com/metosin/kekkonen
+* http://yuppiechef.github.io/cqrs-server/
 * http://verraes.net/2014/05/functional-foundation-for-cqrs-event-sourcing/
 
 ### Datomic
