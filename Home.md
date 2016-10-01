@@ -48,6 +48,8 @@
 * https://github.com/pointslope/docker-datomic-example
 * http://yellerapp.com/posts/2015-03-09-datomic-migrations.html
 
+* https://github.com/zcaudate/adi
+
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
 * Wrapping Clojure Tooling in Containers: https://www.youtube.com/watch?v=FtkHgQSSb3c
