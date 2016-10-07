@@ -47,6 +47,7 @@
 * https://github.com/jamesmartin/datomic-tutorial
 * https://github.com/pointslope/docker-datomic-example
 * http://yellerapp.com/posts/2015-03-09-datomic-migrations.html
+* http://www.slideshare.net/StampedeCon/datomic-a-modern-database-stampedecon-2014
 
 * https://github.com/zcaudate/adi
 
