@@ -51,9 +51,9 @@
 
 * https://github.com/zcaudate/adi
 
-  * Transaction functions
-     * https://github.com/Datomic/day-of-datomic/blob/master/tutorial/transaction_function_exceptions.clj#L15
-     * https://github.com/Datomic/datomic-java-examples/blob/master/src/java/datomic/samples/TxFunctions.java
+* Transaction functions
+   * https://github.com/Datomic/day-of-datomic/blob/master/tutorial/transaction_function_exceptions.clj#L15
+   * https://github.com/Datomic/datomic-java-examples/blob/master/src/java/datomic/samples/TxFunctions.java
 
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
