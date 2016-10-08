@@ -73,6 +73,8 @@
 * http://alexander-hill.tumblr.com/post/85931712980/end-to-end-testing-a-clojure-http-server
 * http://blog.josephwilk.net/clojure/isolating-external-dependencies-in-clojure.html
 
+* https://8thlight.com/blog/eric-smith/2016/10/05/a-testable-clojurescript-setup.html
+
 #### Property based test
 * http://blog.altometrics.com/2016/06/property-based-testing-with-clojure-and-datomic-part-1/
 * http://blog.cognitect.com/blog/2016/7/26/clojure-spec-screencast-testing
