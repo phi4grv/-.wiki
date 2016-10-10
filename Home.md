@@ -49,7 +49,7 @@
 * https://github.com/pointslope/docker-datomic-example
 * http://yellerapp.com/posts/2015-03-09-datomic-migrations.html
 * http://www.slideshare.net/StampedeCon/datomic-a-modern-database-stampedecon-2014
-
+* http://vvvvalvalval.github.io/posts/2016-07-24-datomic-web-app-a-practical-guide.html
 * https://github.com/zcaudate/adi
 
 * Transaction functions
