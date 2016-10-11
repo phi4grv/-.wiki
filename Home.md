@@ -14,6 +14,9 @@
 * https://github.com/MichaelDrogalis/dire
 * https://github.com/ztellman/potemkin
 * http://www.lispcast.com/json-serialization-api-clojure
+
+* Date and Time
+  * https://github.com/dm3/clojure.java-time
 * Config
   * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
 
