@@ -35,6 +35,7 @@
 * Repl
   * http://dev.solita.fi/2014/03/18/pimp-my-repl.html
   * https://lambdaisland.com/guides/clojure-repls/
+  * https://github.com/binaryage/dirac/blob/master/docs/about-repls.md
 
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
