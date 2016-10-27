@@ -44,6 +44,7 @@
 * https://github.com/metosin/kekkonen
 * http://yuppiechef.github.io/cqrs-server/
 * http://verraes.net/2014/05/functional-foundation-for-cqrs-event-sourcing/
+* https://github.com/teaforthecat/bones
 
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
