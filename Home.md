@@ -4,6 +4,9 @@
 # References
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
+## Category Theory
+* http://yogsototh.github.io/Category-Theory-Presentation
+
 ## Clojure
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
 * https://funcool.github.io/clojurescript-unraveled/
