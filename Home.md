@@ -48,6 +48,8 @@
 * http://yuppiechef.github.io/cqrs-server/
 * http://verraes.net/2014/05/functional-foundation-for-cqrs-event-sourcing/
 * https://github.com/teaforthecat/bones
+#### Event Souring
+* http://blog.zilverline.com/2012/07/04/simple-event-sourcing-introduction-part-1/
 
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
@@ -69,6 +71,8 @@
 * Wrapping Clojure Tooling in Containers: https://www.youtube.com/watch?v=FtkHgQSSb3c
 * http://stackoverflow.com/questions/22422820/connecting-to-a-headless-nrepl-running-in-a-docker-container-from-another-contai
 
+### Event Sourcing
+* http://blog.zilverline.com/2012/07/04/simple-event-sourcing-introduction-part-1/
 ### Monitoring
 * https://metrics-clojure.readthedocs.io/en/latest/
 
