@@ -51,6 +51,9 @@
 #### Event Souring
 * http://blog.zilverline.com/2012/07/04/simple-event-sourcing-introduction-part-1/
 
+### Database
+* http://aosabook.org/en/500L/an-archaeology-inspired-database.html
+
 ### Datomic
 * http://nomadpreneur.blogspot.com.au/2013/02/getting-started-with-lein-datomic.html
 * http://www.flyingmachinestudios.com/programming/building-a-forum-with-clojure-datomic-angular/
