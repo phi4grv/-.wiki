@@ -17,6 +17,8 @@
 * https://github.com/MichaelDrogalis/dire
 * https://github.com/ztellman/potemkin
 * http://www.lispcast.com/json-serialization-api-clojure
+* Quote
+  * https://8thlight.com/blog/colin-jones/2012/05/22/quoting-without-confusion.html
 
 * Date and Time
   * https://github.com/dm3/clojure.java-time
