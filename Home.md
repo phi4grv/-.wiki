@@ -6,6 +6,7 @@
 
 ## Category Theory
 * http://yogsototh.github.io/Category-Theory-Presentation
+* https://www.youtube.com/playlist?list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_
 
 ## Clojure
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
