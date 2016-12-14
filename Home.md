@@ -8,7 +8,10 @@
 * http://yogsototh.github.io/Category-Theory-Presentation
 * https://www.youtube.com/playlist?list=PLbgaMIhjbmEnaH_LTkxLI7FMa2HsnawM_
   * 2.1
-    * Isomorphism, Injective, Surjective    
+    * Isomorphism
+    * Monomorphism, Injective(monic)
+    * Epimorphism, Surjective(epic)
+    
 
 ## Clojure
 * http://kendru.github.io/restful-clojure/2014/02/19/getting-a-web-server-up-and-running-with-compojure-restful-clojure-part-2/
