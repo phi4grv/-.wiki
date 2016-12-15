@@ -1,7 +1,7 @@
 
-# [Clojure](https://github.com/phi4grv/-/wiki/Clojure)
-# [Haskell](https://github.com/phi4grv/-/wiki/Haskell)
-# [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
+## [Clojure](https://github.com/phi4grv/-/wiki/Clojure)
+## [Haskell](https://github.com/phi4grv/-/wiki/Haskell)
+## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
 
 # References
 # [Markdown](https://guides.github.com/features/mastering-markdown)
