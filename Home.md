@@ -5,10 +5,16 @@
     * Isomorphism
     * Monomorphism, Injective(monic)
     * Epimorphism, Surjective(epic)
+
 ## [Clojure](https://github.com/phi4grv/-/wiki/Clojure)
+
 ## [Haskell](https://github.com/phi4grv/-/wiki/Haskell)
+
 ## [Javascript](https://github.com/phi4grv/-/wiki/Javascript)
+
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
+
 ## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
+
 ## Zookeeper
 * https://www.infoq.com/presentations/Misconfiguration-ZooKeeper
