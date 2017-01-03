@@ -1,7 +1,7 @@
 # Font
 * 나눔고딕
 * Source Code Powerline
-
+* D2Coding Powerline: http://dalgona.128bit.tech/d2coding-powerline/
 # Terminal
 * Zenburn Profile
 * Bash-it
