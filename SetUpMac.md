@@ -9,6 +9,10 @@
 * Oh-my-zsh
 * Homeshick
 
+## Tmux
+* https://www.sitepoint.com/10-killer-tmux-tips
+
+
 # Misc
 * http://blog.coldflake.com/posts/Minimal-Development-Setup-for-Mac-OS/
 * 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/297
