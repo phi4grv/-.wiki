@@ -8,8 +8,10 @@
 * https://github.com/ztellman/potemkin
 * http://www.lispcast.com/json-serialization-api-clojure
 
-* Coding Conventions
+* Coding Style
+  * https://github.com/bbatsov/clojure-style-guide
   * https://stuartsierra.com/2016/01/09/how-to-name-clojure-functions
+  * http://dev.clojure.org/display/community/Library+Coding+Standards
 
 * Config
   * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
