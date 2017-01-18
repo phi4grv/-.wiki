@@ -7,25 +7,31 @@
 * https://github.com/MichaelDrogalis/dire
 * https://github.com/ztellman/potemkin
 * http://www.lispcast.com/json-serialization-api-clojure
-* Quote
-  * https://8thlight.com/blog/colin-jones/2012/05/22/quoting-without-confusion.html
+
+* Coding Conventions
+  * https://stuartsierra.com/2016/01/09/how-to-name-clojure-functions
+
+* Config
+  * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
 
 * Date and Time
   * https://github.com/dm3/clojure.java-time
-* Config
-  * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
+
+* Liberator
+  * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
+  * https://github.com/sattvik/liberator-transit
 
 * Logging
   * https://8thlight.com/blog/kevin-buchanan/2014/12/08/organizing-your-clojure-environment-and-logs-with-leiningen.html
   * https://github.com/malcolmsparks/clj-logging-config
   * https://github.com/ptaoussanis/timbre
   * https://github.com/cloojure/demo/tree/master/timbre
-* Liberator
-  * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
-  * https://github.com/sattvik/liberator-transit
 
 * Onyx
   * http://www.stuttaford.me/2016/01/15/how-cognician-uses-onyx/
+
+* Quote
+  * https://8thlight.com/blog/colin-jones/2012/05/22/quoting-without-confusion.html
 
 * Repl
   * http://dev.solita.fi/2014/03/18/pimp-my-repl.html
