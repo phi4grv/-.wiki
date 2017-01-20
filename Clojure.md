@@ -82,6 +82,7 @@
 ### Spec
  * Util for clojure.test: https://gist.github.com/jmglov/30571ede32d34208d77bebe51bb64f29
  * Example: https://gist.github.com/ghoseb/9f81ca592a56c23a4f7564e813d23ea5
+ * http://blog.cognitect.com/blog/2016/10/5/interactive-development-with-clojurespec
 
 ### Test
 * https://github.com/gphilipp/bdd-guide-clojure
