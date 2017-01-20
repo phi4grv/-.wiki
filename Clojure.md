@@ -99,6 +99,8 @@
 ### Vim
 * http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
 * [Vim-sexp cheatsheet](https://gist.github.com/cszentkiralyi/a9a4e78dc746e29e0cc8)
+* Examples
+  * https://github.com/daveray/vimfiles/blob/master/after/ftplugin/clojure.vim
 
 ### Pair
 * http://collectiveidea.com/blog/archives/2014/02/18/a-simple-pair-programming-setup-with-ssh-and-tmux/
