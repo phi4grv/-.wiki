@@ -7,6 +7,7 @@
 * https://github.com/MichaelDrogalis/dire
 * https://github.com/ztellman/potemkin
 * http://www.lispcast.com/json-serialization-api-clojure
+* https://adambard.com/blog/greatest-clojure-hits/
 
 * Coding Style
   * https://github.com/bbatsov/clojure-style-guide
