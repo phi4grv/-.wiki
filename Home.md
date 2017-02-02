@@ -8,6 +8,9 @@
 
 ## [Clojure](https://github.com/phi4grv/-/wiki/Clojure)
 
+## Emacs
+* http://www.howardism.org/Technical/Emacs/why-emacs.html
+
 ## [Haskell](https://github.com/phi4grv/-/wiki/Haskell)
 
 ## [Javascript](https://github.com/phi4grv/-/wiki/Javascript)
