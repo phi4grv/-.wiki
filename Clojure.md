@@ -77,6 +77,8 @@
 
 ### Event Sourcing
 * http://blog.zilverline.com/2012/07/04/simple-event-sourcing-introduction-part-1/
+* http://www.jayway.com/2013/04/02/event-sourcing-in-clojure/
+
 ### Monitoring
 * https://metrics-clojure.readthedocs.io/en/latest/
 
