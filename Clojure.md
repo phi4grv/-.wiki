@@ -85,6 +85,9 @@
  * Example: https://gist.github.com/ghoseb/9f81ca592a56c23a4f7564e813d23ea5
  * http://blog.cognitect.com/blog/2016/10/5/interactive-development-with-clojurespec
 
+#### Generator
+  * http://blog.cognitect.com/blog/2016/8/10/clojure-spec-screencast-customizing-generators
+
 ### Test
 * https://github.com/gphilipp/bdd-guide-clojure
 * https://github.com/punkisdead/lein-cucumber
