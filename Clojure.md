@@ -90,8 +90,8 @@
 * https://github.com/punkisdead/lein-cucumber
 * http://alexander-hill.tumblr.com/post/85931712980/end-to-end-testing-a-clojure-http-server
 * http://blog.josephwilk.net/clojure/isolating-external-dependencies-in-clojure.html
-
 * https://8thlight.com/blog/eric-smith/2016/10/05/a-testable-clojurescript-setup.html
+* https://engineering.fundingcircle.com/blog/2016/01/11/tdd-in-clojure/
 
 #### Property based test
 * http://blog.altometrics.com/2016/06/property-based-testing-with-clojure-and-datomic-part-1/
