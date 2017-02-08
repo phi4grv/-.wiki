@@ -96,6 +96,7 @@
 #### Property based test
 * http://blog.altometrics.com/2016/06/property-based-testing-with-clojure-and-datomic-part-1/
 * http://blog.cognitect.com/blog/2016/7/26/clojure-spec-screencast-testing
+* http://yellerapp.com/posts/2015-04-13-effective-test-check.html
 
 ### Vim
 * http://astashov.github.io/blog/2014/07/30/perfect-clojurescript-development-environment-with-vim/
