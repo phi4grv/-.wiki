@@ -51,6 +51,7 @@
 * https://github.com/teaforthecat/bones
 #### Event Souring
 * http://blog.zilverline.com/2012/07/04/simple-event-sourcing-introduction-part-1/
+* https://github.com/cer/event-sourcing-examples
 
 ### Database
 * http://aosabook.org/en/500L/an-archaeology-inspired-database.html
