@@ -41,6 +41,9 @@
   * https://lambdaisland.com/guides/clojure-repls/
   * https://github.com/binaryage/dirac/blob/master/docs/about-repls.md
 
+* Rest
+  * https://kendru.github.io/restful-clojure/2015/03/13/securing-service-restful-clojure-part-4/
+
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
