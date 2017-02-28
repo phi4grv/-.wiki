@@ -17,6 +17,9 @@
 
 ## [Markdown](https://guides.github.com/features/mastering-markdown)
 
+## OpenID Connect
+* https://connect2id.com/learn/openid-connect
+
 ## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
 
 ## Zookeeper
