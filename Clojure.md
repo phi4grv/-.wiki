@@ -59,6 +59,7 @@
 * https://github.com/cer/event-sourcing-examples
 * https://github.com/rill-event-sourcing/rill
 * https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson
+* https://skillsmatter.com/skillscasts/3836-event-store-as-a-read-model
 
 ### Cucumber
 * https://robots.thoughtbot.com/writing-better-cucumber-scenarios-or-why-were
