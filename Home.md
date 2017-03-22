@@ -20,6 +20,9 @@
 ## OpenID Connect
 * https://connect2id.com/learn/openid-connect
 
+## Redis
+* https://matt.sh/advanced-redis-pubsub-scripts
+
 ## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
 
 ## Zookeeper
