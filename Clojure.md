@@ -110,6 +110,7 @@
 * http://blog.josephwilk.net/clojure/isolating-external-dependencies-in-clojure.html
 * https://8thlight.com/blog/eric-smith/2016/10/05/a-testable-clojurescript-setup.html
 * https://engineering.fundingcircle.com/blog/2016/01/11/tdd-in-clojure/
+* http://dev.solita.fi/2017/04/10/making-software-testing-easier-with-clojure.html?utm_source=dlvr.it&utm_medium=twitter
 
 #### Property based test
 * http://blog.altometrics.com/2016/06/property-based-testing-with-clojure-and-datomic-part-1/
