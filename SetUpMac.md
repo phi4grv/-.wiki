@@ -4,7 +4,10 @@
 * D2Coding Powerline: http://dalgona.128bit.tech/d2coding-powerline/
 
 # Terminal
-* Zenburn Profile
+* https://github.com/lysyi3m/osx-terminal-themes
+  * Solarized Darcula
+* http://iterm2colorschemes.com/
+  * Tomorrow Night Eighties
 * Bash-it
 * Oh-my-zsh
 * Homeshick
@@ -12,10 +15,8 @@
 ## Tmux
 * https://www.sitepoint.com/10-killer-tmux-tips
 
-
 # Misc
 * http://blog.coldflake.com/posts/Minimal-Development-Setup-for-Mac-OS/
 * 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/297
 * 딜레이 없는 한영 전환: http://macnews.tistory.com/178
 * 아이튠즈 한글 상위로 실행: defaults write -app iTunes AppleLanguages "(ko)"
-
