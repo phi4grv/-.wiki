@@ -8,9 +8,15 @@
   * Solarized Darcula
 * http://iterm2colorschemes.com/
   * Tomorrow Night Eighties
-* Bash-it
-* Oh-my-zsh
 * Homeshick
+  * brew install homeshick
+* bash
+  * homeshick clone bash-it
+  * ~/.bash_it/install.sh
+  * edit ~/.bash_profile
+* zsh
+  * homeshick clone zgen
+  * ~/.zgen/local/fzf/init-marks.sh
 
 ## Tmux
 * https://www.sitepoint.com/10-killer-tmux-tips
