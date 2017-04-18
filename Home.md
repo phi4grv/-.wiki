@@ -25,5 +25,9 @@
 
 ## [Set up Mac](https://github.com/phi4grv/-/wiki/SetUpMac)
 
+## Vi
+* http://learnvimscriptthehardway.stevelosh.com/
+* http://stevelosh.com/blog/2010/09/coming-home-to-vim/
+
 ## Zookeeper
 * https://www.infoq.com/presentations/Misconfiguration-ZooKeeper
