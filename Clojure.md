@@ -33,6 +33,7 @@
 
 * Onyx
   * http://www.stuttaford.me/2016/01/15/how-cognician-uses-onyx/
+  * https://dataissexy.wordpress.com/2016/08/03/using-onyx-template-to-craft-a-kafka-streaming-application-part-2-clojure-onyx-kafka-streaming-data/
 
 * Quote
   * https://8thlight.com/blog/colin-jones/2012/05/22/quoting-without-confusion.html
