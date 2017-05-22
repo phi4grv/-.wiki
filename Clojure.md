@@ -10,6 +10,9 @@
 * http://www.lispcast.com/json-serialization-api-clojure
 * https://adambard.com/blog/greatest-clojure-hits/
 
+* ClojureScript
+  * https://github.com/magomimmo/modern-cljs
+
 * Coding Style
   * https://github.com/bbatsov/clojure-style-guide
   * https://stuartsierra.com/2016/01/09/how-to-name-clojure-functions
