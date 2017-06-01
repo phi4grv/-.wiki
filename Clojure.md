@@ -12,6 +12,7 @@
 
 * ClojureScript
   * https://github.com/magomimmo/modern-cljs
+  * http://blog.cognitect.com/blog/2017/5/22/restate-your-ui-using-state-machines-to-simplify-user-interface-development
 
 * Coding Style
   * https://github.com/bbatsov/clojure-style-guide
