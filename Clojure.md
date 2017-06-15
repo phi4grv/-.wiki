@@ -83,10 +83,12 @@
 * http://www.slideshare.net/StampedeCon/datomic-a-modern-database-stampedecon-2014
 * http://vvvvalvalval.github.io/posts/2016-07-24-datomic-web-app-a-practical-guide.html
 * https://github.com/zcaudate/adi
-
 * Transaction functions
    * https://github.com/Datomic/day-of-datomic/blob/master/tutorial/transaction_function_exceptions.clj#L15
    * https://github.com/Datomic/datomic-java-examples/blob/master/src/java/datomic/samples/TxFunctions.java
+
+### Deploy
+* https://cemerick.com/2010/08/24/hosting-maven-repos-on-github/
 
 ### Docker
 * http://www.rkn.io/2014/09/13/clojure-docker/
