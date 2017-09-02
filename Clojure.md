@@ -26,6 +26,19 @@
 * Date and Time
   * https://github.com/dm3/clojure.java-time
 
+* Leiningen
+  * deploy to local file
+    ```
+    * To get the Lein 2 equivalent of @stuartsierra's command above without using Maven:
+    Add to project.clj:
+    :repositories [["project" {:url "file:repo" username "" :password ""}]]
+    Run lein deploy [repo] [artifact] [version] [jar-path]
+    lein deploy project local/bar 1.0.0 bar.jar
+    
+    Then you can add the dependency to project.clj as:
+    [local/bar "1.0.0"]
+    ```
+
 * Liberator
   * https://www.ykode.com/2014/12/05/jumpstart-clojure-api.html
   * https://github.com/sattvik/liberator-transit
