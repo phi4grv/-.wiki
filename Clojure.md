@@ -28,6 +28,7 @@
 
 * Leiningen
   * deploy to local file
+    * https://gist.github.com/stuartsierra/3062743
     ```
     * To get the Lein 2 equivalent of @stuartsierra's command above without using Maven:
     Add to project.clj:
