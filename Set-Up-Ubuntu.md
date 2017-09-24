@@ -23,9 +23,9 @@
 > virsh shutdown template 
 
 # mount guest's disk and enable a service like follows
-> guestmount -d template -i /mnt 
+> guestmount -d ubuntu1604 -i /mnt 
 ln -s /mnt/lib/systemd/system/getty@.service /mnt/etc/systemd/system/getty.target.wants/getty@ttyS0.service 
 > umount /mnt
 
 # start guest again, if it's possible to connect to the guest's console, it's OK all
-> virsh start template --console 
+> virsh start ubuntu1604 --console 
