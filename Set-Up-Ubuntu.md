@@ -1,8 +1,17 @@
 # Set Up Ubuntu
 
 ## KVM
-
 ```
+auto br0
+iface br0 inet dhcp
+        bridge_ports eth0
+        bridge_stp off
+        bridge_fd 0
+        bridge_maxwait 0
+```
+```
+> sudo adduser `id -un` libvirtd
+
 > sudo -i 
 > apt-get -y install libosinfo-bin libguestfs-tools virt-top
 
