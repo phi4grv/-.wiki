@@ -1,4 +1,4 @@
-# Set up Ubuntu
+# Set Up Ubuntu
 
 ## KVM
 
