@@ -1,0 +1,31 @@
+# Set up Ubuntu
+
+## KVM
+
+```
+> sudo -i 
+> apt-get -y install libosinfo-bin libguestfs-tools virt-top
+
+> virt-install \
+--name ubuntu1604 \
+--ram 4096 \
+--disk path=$HOME/vms/ubuntu1604.qcow2,size=20 \
+--vcpus 2 \
+--os-type linux \
+--os-variant ubuntu16.04 \
+--network bridge=br0 \
+--graphics none \
+--console pty,target_type=serial \
+--location 'http://archive.ubuntu.com/ubuntu/dists/xenial/main/installer-amd64/' \
+--extra-args 'console=tty0 console=ttyS0,115200n8 serial'
+
+# after installation, back to KVM host and shutdown the guest like follows
+> virsh shutdown template 
+
+# mount guest's disk and enable a service like follows
+> guestmount -d template -i /mnt 
+ln -s /mnt/lib/systemd/system/getty@.service /mnt/etc/systemd/system/getty.target.wants/getty@ttyS0.service 
+> umount /mnt
+
+# start guest again, if it's possible to connect to the guest's console, it's OK all
+> virsh start template --console 
