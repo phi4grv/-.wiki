@@ -74,5 +74,16 @@ ln -s .config/nvim/init.vim .vimrc
 
 ## Developement
 ```
-* sudo apt-get install default-jdk
+sudo apt-get install build-essential
+sudo apt-get install default-jdk
+```
+* Ctags
+```
+sudo apt-get install autoconf pkg-config
+git clone https://github.com/universal-ctags/ctags.git
+cd ctags
+./autogen.sh 
+./configure
+make
+sudo make install
 ```
