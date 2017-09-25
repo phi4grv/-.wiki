@@ -38,4 +38,15 @@ iface br0 inet dhcp
 > umount /mnt
 
 # start guest again, if it's possible to connect to the guest's console, it's OK all
-> virsh start ubuntu1604 --console 
+> virsh start ubuntu1604 --console
+```
+
+## Shell
+* Homeshick
+```
+git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick
+printf '\nsource "$HOME/.homesick/repos/homeshick/homeshick.sh"' >> $HOME/.bashrc
+```
+
+
+```
