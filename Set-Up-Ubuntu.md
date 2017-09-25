@@ -50,7 +50,7 @@ printf '\nsource "$HOME/.homesick/repos/homeshick/homeshick.sh"' >> $HOME/.bashr
 
 ```
 homeshick clone git git@bitbucket.org:phi4grv/dotfiles.git
-sudo agt-get install tmux
+sudo agt-get install tmux silversearcher-ag
 
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 ~/.fzf/install
