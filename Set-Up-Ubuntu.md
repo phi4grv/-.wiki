@@ -10,10 +10,11 @@ iface br0 inet dhcp
         bridge_maxwait 0
 ```
 ```
+> sudo -i
+> apt-get install qemu-kvm libvirt-bin virtinst bridge-utils cpu-checker
 > sudo adduser `id -un` libvirtd
 
-> sudo -i 
-> apt-get -y install libosinfo-bin libguestfs-tools virt-top
+> apt-get install libosinfo-bin libguestfs-tools virt-top
 
 > virt-install \
 --name ubuntu1604 \
