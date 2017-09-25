@@ -30,7 +30,7 @@ iface br0 inet dhcp
 --extra-args 'console=tty0 console=ttyS0,115200n8 serial'
 
 # after installation, back to KVM host and shutdown the guest like follows
-> virsh shutdown template 
+> virsh shutdown ubuntu1604 
 
 # mount guest's disk and enable a service like follows
 > guestmount -d ubuntu1604 -i /mnt 
