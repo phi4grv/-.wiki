@@ -58,6 +58,9 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 
 * Zsh
 ```
+sudo apt-get install zsh sqlite3
 homeshick clone git@bitbucket.org:phi4grv/zgen.git
+zsh
 ~/.zgen/local/fzf/init-marks.sh
+chsh -s $(which zsh)
 ```
