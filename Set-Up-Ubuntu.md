@@ -71,3 +71,8 @@ homeshick clone git@bitbucket.org:phi4grv/nvim.git
 ln -s ~/.config/nvim ~/.vim
 ln -s .config/nvim/init.vim .vimrc
 ```
+
+## Developement
+```
+* sudo apt-get install default-jdk
+```
