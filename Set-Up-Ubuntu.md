@@ -64,3 +64,7 @@ zsh
 ~/.zgen/local/fzf/init-marks.sh
 chsh -s $(which zsh)
 ```
+* Vim
+```
+homeshick clone git@bitbucket.org:phi4grv/nvim.git
+```                                                                                                   
