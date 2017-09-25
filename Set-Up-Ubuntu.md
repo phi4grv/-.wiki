@@ -11,10 +11,10 @@ iface br0 inet dhcp
 ```
 ```
 > sudo -i
-> apt-get install qemu-kvm libvirt-bin virtinst bridge-utils cpu-checker
+> apt install qemu-kvm libvirt-bin virtinst bridge-utils cpu-checker
 > sudo adduser `id -un` libvirtd
 
-> apt-get install libosinfo-bin libguestfs-tools virt-top
+> apt install libosinfo-bin libguestfs-tools virt-top
 
 > virt-install \
 --name ubuntu1604 \
@@ -50,7 +50,7 @@ printf '\nsource "$HOME/.homesick/repos/homeshick/homeshick.sh"' >> $HOME/.bashr
 
 ```
 homeshick clone git git@bitbucket.org:phi4grv/dotfiles.git
-sudo agt-get install tmux silversearcher-ag
+sudo agt install tmux silversearcher-ag
 
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 ~/.fzf/install
@@ -66,7 +66,7 @@ chsh -s $(which zsh)
 ```
 * Vim
 ```
-sudo apt-get install vim-nox
+sudo apt install vim-nox
 homeshick clone git@bitbucket.org:phi4grv/nvim.git
 ln -s ~/.config/nvim ~/.vim
 ln -s .config/nvim/init.vim .vimrc
@@ -74,12 +74,12 @@ ln -s .config/nvim/init.vim .vimrc
 
 ## Developement
 ```
-sudo apt-get install build-essential
-sudo apt-get install default-jdk
+sudo apt install build-essential
+sudo apt install default-jdk
 ```
 * Ctags
 ```
-sudo apt-get install autoconf pkg-config
+sudo apt install autoconf pkg-config
 git clone https://github.com/universal-ctags/ctags.git
 cd ctags
 ./autogen.sh 
