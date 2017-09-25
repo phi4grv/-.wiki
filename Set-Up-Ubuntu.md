@@ -68,6 +68,6 @@ chsh -s $(which zsh)
 ```
 sudo apt-get install vim-nox
 homeshick clone git@bitbucket.org:phi4grv/nvim.git
-ln -s ~/.local/share/nvim/site ~/.vim 
+ln -s ~/.config/nvim ~/.vim
 ln -s .config/nvim/init.vim .vimrc
 ```
