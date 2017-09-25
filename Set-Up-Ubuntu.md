@@ -34,7 +34,7 @@ iface br0 inet dhcp
 
 # mount guest's disk and enable a service like follows
 > guestmount -d ubuntu1604 -i /mnt 
-ln -s /mnt/lib/systemd/system/getty@.service /mnt/etc/systemd/system/getty.target.wants/getty@ttyS0.service 
+> ln -s /mnt/lib/systemd/system/getty@.service /mnt/etc/systemd/system/getty.target.wants/getty@ttyS0.service 
 > umount /mnt
 
 # start guest again, if it's possible to connect to the guest's console, it's OK all
