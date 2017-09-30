@@ -105,6 +105,4 @@ sudo apt install docker-ce
 ```
 
 ## Tip
-```
 It is almost always possible to setup a reverse ssh connection using SSH port forwarding. Just add RemoteForward 127.0.0.1:2222 127.0.0.1:22 to the servers entry in your local .ssh/config, and then execute ssh -p 2222 127.0.0.1 on the remote machine, which will then redirect the 
-```
