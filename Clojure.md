@@ -10,6 +10,7 @@
 * http://www.lispcast.com/json-serialization-api-clojure
 * https://adambard.com/blog/greatest-clojure-hits
 * http://eli.thegreenplace.net/2017/reducers-transducers-and-coreasync-in-clojure/?utm_source=dlvr.it&utm_medium=facebook
+* https://lambdaisland.com/guides/clojure-repls/clojure-repls
 
 * ClojureScript
   * https://github.com/magomimmo/modern-cljs
