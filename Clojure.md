@@ -12,6 +12,9 @@
 * http://eli.thegreenplace.net/2017/reducers-transducers-and-coreasync-in-clojure/?utm_source=dlvr.it&utm_medium=facebook
 * https://lambdaisland.com/guides/clojure-repls/clojure-repls
 
+* Boot
+  * https://www.braveclojure.com/appendix-b/
+
 * ClojureScript
   * https://github.com/magomimmo/modern-cljs
   * http://blog.cognitect.com/blog/2017/5/22/restate-your-ui-using-state-machines-to-simplify-user-interface-development
