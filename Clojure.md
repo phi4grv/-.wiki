@@ -24,6 +24,10 @@
   * https://stuartsierra.com/2016/01/09/how-to-name-clojure-functions
   * http://dev.clojure.org/display/community/Library+Coding+Standards
 
+* Concurrency
+  * http://danlebrero.com/2017/06/12/delay-clojure-forgotten-concurrency-primitive/
+  * https://purelyfunctional.tv/guide/clojure-concurrency-the-ultimate-guide/
+
 * Config
   * http://realworldclojure.com/application-configuration/?utm_source=dlvr.it&utm_medium=facebook
 
