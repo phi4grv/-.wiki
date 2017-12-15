@@ -2,6 +2,10 @@
 * 나눔고딕
 * Source Code Powerline
 * D2Coding Powerline: http://dalgona.128bit.tech/d2coding-powerline/
+```
+brew tap caskroom/fonts
+brew 
+```
 
 # Terminal
 * https://github.com/lysyi3m/osx-terminal-themes
