@@ -76,6 +76,9 @@
 * Ring
   * http://www.learningclojure.com/2013/01/getting-started-with-ring.html
 
+* Tool.Deps
+  * http://www.functionalbytes.nl/clojure/nodejs/figwheel/repl/clojurescript/cli/2017/12/20/tools-deps-figwheel.html
+
 ### CQRS
 * https://github.com/metosin/kekkonen
 * http://yuppiechef.github.io/cqrs-server/
