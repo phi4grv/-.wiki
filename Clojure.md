@@ -78,6 +78,8 @@
 
 * Tool.Deps
   * http://www.functionalbytes.nl/clojure/nodejs/figwheel/repl/clojurescript/cli/2017/12/20/tools-deps-figwheel.html
+  * https://gist.github.com/robert-stuttaford/b03de6eade713cea49c0411e6f817813
+  * https://github.com/cognitect-labs/test-runner
 
 ### CQRS
 * https://github.com/metosin/kekkonen
