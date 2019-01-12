@@ -13,7 +13,8 @@ brew
 * http://iterm2colorschemes.com/
   * Tomorrow Night Eighties
 * Homeshick
-  * brew install homeshick
+  * git clone https://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick
+
 * bash
   * homeshick clone bash-it
   * ~/.bash_it/install.sh
