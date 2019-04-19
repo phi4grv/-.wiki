@@ -31,3 +31,7 @@ brew
 * 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/297
 * 딜레이 없는 한영 전환: http://macnews.tistory.com/178
 * 아이튠즈 한글 상위로 실행: defaults write -app iTunes AppleLanguages "(ko)"
+
+## AppleScript
+* References For Learning & Using Applescript
+  * fhttps://gist.github.com/ccstone/716173d330caa118d09c
