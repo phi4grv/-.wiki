@@ -34,4 +34,4 @@ brew
 
 ## AppleScript
 * References For Learning & Using Applescript
-  * fhttps://gist.github.com/ccstone/716173d330caa118d09c
+  * https://gist.github.com/ccstone/716173d330caa118d09c
