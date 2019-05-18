@@ -35,3 +35,7 @@ brew
 ## AppleScript
 * References For Learning & Using Applescript
   * https://gist.github.com/ccstone/716173d330caa118d09c
+
+# Shortcuts
+* Customise any macOS keyboard shortcut with AppleScript and Quicksilver
+
