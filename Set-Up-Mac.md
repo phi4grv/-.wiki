@@ -38,4 +38,6 @@ brew
 
 # Shortcuts
 * Customise any macOS keyboard shortcut with AppleScript and Quicksilver
+  * https://www.chriswrites.com/customise-macos-keyboard-shortcut-applescript-quicksilver/
+
 
