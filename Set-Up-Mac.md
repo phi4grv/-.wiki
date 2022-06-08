@@ -1,9 +1,3 @@
-# Hide Volume
-* https://www.idownloadblog.com/2016/12/02/how-to-hide-mounted-volumes-from-desktop-finder/
-```
-sudo SetFile -a V /Volumes/"Drive Name"  && killall Finder
-```
-
 # Font
 * 나눔고딕
 * Source Code Powerline
