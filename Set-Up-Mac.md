@@ -1,3 +1,9 @@
+# Hide Volume
+* https://www.geekbitzone.com/posts/macos/macos-hide-external-drives/
+```
+chflags hidden /opt/homebrew
+```
+
 # Font
 * 나눔고딕
 * Source Code Powerline
