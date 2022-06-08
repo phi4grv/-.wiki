@@ -8,12 +8,14 @@ brew install font-d2coding
 ```
 
 # Terminal
-* https://github.com/lysyi3m/osx-terminal-themes
+* https://github.com/lysyi3m/macos-terminal-themes
   * Solarized Darcula
+  * Tomorrow Night Eighties
 * http://iterm2colorschemes.com/
   * Tomorrow Night Eighties
 * Homeshick
   * git clone https://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick
+  * brew install homeshick - can't find formula
 
 * bash
   * homeshick clone bash-it
