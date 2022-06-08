@@ -1,7 +1,7 @@
 # Hide Volume
-* https://www.geekbitzone.com/posts/macos/macos-hide-external-drives/
+* https://www.idownloadblog.com/2016/12/02/how-to-hide-mounted-volumes-from-desktop-finder/
 ```
-chflags hidden /opt/homebrew
+sudo SetFile -a V /Volumes/"Drive Name"  && killall Finder
 ```
 
 # Font
