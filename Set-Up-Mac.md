@@ -15,8 +15,7 @@ brew install font-d2coding
   * Tomorrow Night Eighties
 * Homeshick
   * git clone https://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick
-  * brew install homeshick - can't find formula
-
+  * brew install homeshick
 * bash
   * homeshick clone bash-it
   * ~/.bash_it/install.sh
