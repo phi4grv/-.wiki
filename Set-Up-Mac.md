@@ -3,8 +3,8 @@
 * Source Code Powerline
 * D2Coding Powerline: http://dalgona.128bit.tech/d2coding-powerline/
 ```
-brew tap caskroom/fonts
-brew 
+brew tap homebrew/cask-fonts
+brew install font-d2coding
 ```
 
 # Terminal
