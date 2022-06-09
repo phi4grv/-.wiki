@@ -28,6 +28,7 @@ brew install font-d2coding
 * https://www.sitepoint.com/10-killer-tmux-tips
 
 # Misc
+* pow -> puma-dev
 * http://blog.coldflake.com/posts/Minimal-Development-Setup-for-Mac-OS/
 * 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/297
 * 딜레이 없는 한영 전환: http://macnews.tistory.com/178
