@@ -34,7 +34,7 @@ brew install font-d2coding
 * http://blog.coldflake.com/posts/Minimal-Development-Setup-for-Mac-OS/
 * 쉬프트 스페이스 한영 전환: http://macnews.tistory.com/297
 * 딜레이 없는 한영 전환: http://macnews.tistory.com/178
-* 아이튠즈 한글 상위로 실행: defaults write -app iTunes AppleLanguages "(ko)"
+* 아이튠즈 한글 상위로 실행: defaults write -app iTunes AppleLanguages "(ko)" => System Preference
   * https://peterfisheyes.wordpress.com/2020/10/31/%EB%A7%A5-os-x%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-app%EB%A7%88%EB%8B%A4-%EC%96%B8%EC%96%B4-%EC%A7%80%EC%A0%95%ED%95%B4/
 
 
