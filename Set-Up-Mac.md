@@ -25,6 +25,8 @@ brew install font-d2coding
   * ~/.zgen/local/fzf/init-marks.sh
 * iterm
   * 한글 깨짐 문제: https://ifuwanna.tistory.com/267
+* fzf-marks
+  * ccleanup
 
 ## Tmux
 * https://www.sitepoint.com/10-killer-tmux-tips
