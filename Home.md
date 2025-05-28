@@ -8,6 +8,8 @@
 
 ## [Clojure](https://github.com/phi4grv/-/wiki/Clojure)
 
+## [Lua](https://github.com/phi4grv/-/wiki/Lua)
+
 ## Emacs
 * http://www.howardism.org/Technical/Emacs/why-emacs.html
 
