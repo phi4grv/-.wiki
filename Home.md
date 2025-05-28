@@ -10,6 +10,10 @@
 
 ## [Lua](https://github.com/phi4grv/-/wiki/Lua)
 
+## [Swift](https://github.com/phi4grv/-/wiki/Swift)
+
+## [iOS](https://github.com/phi4grv/-/wiki/iOS)
+
 ## Emacs
 * http://www.howardism.org/Technical/Emacs/why-emacs.html
 
